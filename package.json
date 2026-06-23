@@ -1,0 +1,8 @@
+{
+  "name": "app-lab-recorder",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "sh -c 'BIN=\"./build/LabRecorder.app/Contents/MacOS/LabRecorder\"; if [ ! -x \"$BIN\" ]; then echo \"LabRecorder binary not found. Build it first — see BUILD.md\"; exit 1; fi; exec \"$BIN\"'"
+  }
+}
